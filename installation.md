@@ -62,4 +62,4 @@ This context file specifies the location of the XProc-Z web archive file, and tw
 
 # Loading the TEI XML
 
-To complete the install, see the instructions for updating data.
+To complete the installation, follow the instructions for [updating data](../Updating-data).
