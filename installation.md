@@ -43,9 +43,10 @@ Download XProc-Z from https://github.com/Conal-Tuohy/XProc-Z/releases/download/1
 
 Install the XProc-Z servlet by creating a [Tomcat "context" file](https://tomcat.apache.org/tomcat-9.0-doc/config/context.html), as described in Tomcat's documentation. To make newton_chymistry the "default" web application (i.e. so that it can be accessed with a base URL of `/`), name the context file `ROOT.xml`.
 
-This context file specifies the location of the XProc-Z web archive file, and two parameters:
+This context file specifies the location of the XProc-Z web archive file, and three parameters:
 * `xproc-z.main` tells XProc-Z where to find the file containing the XProc pipeline which it should use to handle HTTP requests.
 * `solr-base-uri` tells that pipeline the address of the Solr instance to use to index the TEI corpus. Note that the final component of the Solr base URI is the name of the Solr core, as defined above.
+* `dc-coverage-regex` provides the pipeline with a regular expression which it can use to filter the set of documents which it will ingest from Xubmit. Only documents whose `dc:coverage` field matches the regex supplied will be ingested. To ingest all documents, the regex `.*` will match any text. To ingest only "production" documents, use the regex `Production`.
 
 ```xml
 <Context path=""
@@ -57,6 +58,9 @@ This context file specifies the location of the XProc-Z web archive file, and tw
              value="/srv/services/chymistry-devel-tomcat-8220/newton_chymistry/xproc/xproc-z.xpl"/>
   <!-- the Solr base URL includes the core name (here "chymistry") -->
   <Parameter name="solr-base-uri" value="http://localhost:8605/solr/chymistry/"/>
+  <!-- This parameter specifies a Regular Expression which must match the dc:coverage field of a Xubmit document -->
+  <!--<Parameter name="dc-coverage-regex" value="Production"/>-->
+  <Parameter name="dc-coverage-regex" value=".*"/>
 </Context>
 ```
 
