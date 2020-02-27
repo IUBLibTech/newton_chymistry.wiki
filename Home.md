@@ -1,5 +1,5 @@
-Welcome to the newton_chymistry wiki!
+# Newton Website Documentation 
 
-[Architecture](Architecture)
-[Installation](installation)
-[Updating-data]
+* [Architecture](Architecture) 
+* [Installation](installation)
+* [Updating Data](Updating-data)
