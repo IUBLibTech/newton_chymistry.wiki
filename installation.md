@@ -9,11 +9,8 @@ Download Solr 7 from https://lucene.apache.org/solr/downloads.html
 Extract the install script from the tarball, and run it. This installs Solr as a service.
 
 ```bash
-tar -xvf solr-7.6.0.tgz 
-solr-7.6.0/bin/install_solr_service.sh --strip-components=2
-solr-7.6.0/bin/install_solr_service.sh 
-tar xzf solr-7.6.0.tgz solr-7.6.0/bin/install_solr_service.sh --strip-components=2
-./install_solr_service.sh solr-7.6.0.tgz
+tar -xvf solr-7.7.2.tgz
+sudo solr-7.7.2/bin/install_solr_service.sh solr-7.7.2.tgz 
 ```
 
 Then create the Solr "core" (database), here called "chymistry"
