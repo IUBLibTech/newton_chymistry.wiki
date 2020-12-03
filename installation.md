@@ -17,7 +17,7 @@ Then create the Solr "core" (database), here called "chymistry"
 
 ```bash
 cd /opt/solr/
-bin/solr create -c chymistry
+sudo -u solr bin/solr create -c chymistry
 ```
 
 # Install Apache Tomcat
