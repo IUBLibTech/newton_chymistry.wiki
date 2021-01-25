@@ -9,9 +9,7 @@ Follow these steps, in order:
 When the application is initially installed, and whenever the TEI files have been updated in Xubmit, you will need to click the following buttons:
 
 * "Update bibliography P5 file from Xubmit"
-* "Update manuscript P4 files from Xubmit", followed by "Convert downloaded P4 files to P5"
-
-NB at some point soon, the P4 files will be retired, and a new Xubmit repository containing P5 files will be used instead. Once this P5 repository is ready, you should update the P5 manuscript files by clicking the button labelled "Update manuscript P5 files from Xubmit".
+* "Update manuscript P5 files from Xubmit"
 
 # When the metadata schema file has changed
 
