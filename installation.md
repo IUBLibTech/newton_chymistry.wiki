@@ -6,7 +6,7 @@ Solr should be installed as a single server (i.e. not the cloud configuration) a
 
 Download Solr 7 from https://lucene.apache.org/solr/downloads.html
 
-(Make sure to look for Solr 7 and not a later version. The newton_chymistry web application is designed to work with Solr 7 and will not connect to later versions like Solr 8 or Solr 9 if those are installed instead. Servers can be configured to run different versions of Solr so each responds on unique port.)
+(Make sure to look for Solr 7 and not a later version. The newton_chymistry web application is designed to work with Solr 7 and will not connect to later versions like Solr 8 or Solr 9. But servers can run differently named versions of Solr as long as each version responds on its own port.)
 
 Extract the install script from the tarball, and run it. This installs Solr as a service.
 
